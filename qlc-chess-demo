@@ -1,4 +1,1 @@
-git remote add origin https://github.com/inomagyt/qlc-chess-demo.git
-git push -u origin main
-git commit -am https://github.com/inomagyt/qlc-chess-demo
-git push
+
